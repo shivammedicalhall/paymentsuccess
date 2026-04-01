@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Successful</title>
+    
+    <meta http-equiv="refresh" content="5;url=https://shivammedicalhall.github.io/finance-study-routine/">
+    
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f0fdf4; /* Light green background */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        
+        .confirmation-card {
+            background-color: white;
+            padding: 50px 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            max-width: 450px;
+            width: 90%;
+        }
+
+        h1 {
+            color: #16a34a; /* Vibrant green for success */
+            margin-top: 0;
+            font-size: 2rem;
+        }
+
+        p {
+            color: #4b5563; /* Dark gray for readability */
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        /* Simple CSS loading spinner */
+        .spinner {
+            margin: 30px auto;
+            width: 40px;
+            height: 40px;
+            border: 4px solid #dcfce7;
+            border-top: 4px solid #16a34a;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .manual-link {
+            display: block;
+            margin-top: 25px;
+            font-size: 0.9rem;
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .manual-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="confirmation-card">
+        <svg style="width: 64px; height: 64px; color: #16a34a; margin-bottom: 15px;" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+        </svg>
+
+        <h1>It's completely yours!</h1>
+        <p>Your transaction was successful. You will be redirected to your content in 5 seconds...</p>
+        
+        <div class="spinner"></div>
+
+        <a href="https://shivammedicalhall.github.io/finance-study-routine/" class="manual-link">Click here if you are not redirected automatically</a>
+    </div>
+
+</body>
+</html>
